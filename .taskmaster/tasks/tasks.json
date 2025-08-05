@@ -1,0 +1,12 @@
+{
+  "tasks": [
+    {
+      "id": 1,
+      "title": "完善项目需求文档",
+      "description": "请编辑.taskmaster/docs/prd.txt文件，填写详细项目需求",
+      "status": "pending",
+      "priority": "high",
+      "details": "在prd.txt文件中描述项目核心功能、技术要求和用户故事"
+    }
+  ]
+}
